@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hetansh Pandya · Gym Routine</title>
+<meta name="description" content="Hetansh Pandya's 6-day strength & core program: a repeatable two-day split with set tracking, a rest timer and form videos.">
+<meta name="theme-color" content="#121010">
+<meta property="og:title" content="Hetansh Pandya · Gym Routine">
+<meta property="og:description" content="6-Day Strength & Core Program. Train smart, progress consistently.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23121010'/%3E%3Cg fill='%23E5483B'%3E%3Crect x='8' y='24' width='6' height='16' rx='1'/%3E%3Crect x='16' y='16' width='6' height='32' rx='1'/%3E%3Crect x='42' y='16' width='6' height='32' rx='1'/%3E%3Crect x='50' y='24' width='6' height='16' rx='1'/%3E%3C/g%3E%3Crect x='22' y='30' width='20' height='4' fill='%23F4ECDF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  /*
+    Spacing scale: 4 · 8 · 16 · 24 · 32 · 48 (tight 8, default 16, section 32).
+    Every line-height and fixed height is a multiple of 8. Borders are inset shadows so they add no size.
+    Press "g" (or open with ?grid) to toggle the 8px grid overlay.
+  */
+  :root {
+    --bg: #121010;            /* charcoal black */
+    --bg-1: #1A1716;
+    --bg-2: #232020;
+    --beige: #F4ECDF;
+    --beige-2: #BFB4A6;
+    --beige-3: #8C8178;
+    --red: #C22A1F;
+    --red-hi: #E5483B;
+    --paper: #F4ECDF;
+    --paper-1: #FBF6EE;
+    --sand: #DCCAB0;
+    --ink: #121010;
+    --ink-2: #5C5048;
+    --line: rgba(244, 236, 223, .08);
+    --line-2: rgba(244, 236, 223, .16);
+    --line-red: rgba(229, 72, 59, .55);
+    --glow: rgba(229, 72, 59, .32);
+    --font: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --ease: cubic-bezier(.2, .8, .2, 1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: hidden; scroll-padding-top: 160px; }
+  body {
+    background: var(--bg);
+    color: var(--beige);
+    font-family: var(--font);
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    padding-bottom: 96px;
+  }
+  body::before {
+    content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background-image: linear-gradient(rgba(244, 236, 223, .028) 1px, transparent 1px), linear-gradient(90deg, rgba(244, 236, 223, .028) 1px, transparent 1px);
+    background-size: 32px 32px;
+    -webkit-mask-image: linear-gradient(180deg, #000, rgba(0, 0, 0, .35));
+    mask-image: linear-gradient(180deg, #000, rgba(0, 0, 0, .35));
+  }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  svg { display: block; }
+  b, strong { font-weight: 500; color: var(--beige); }
+  :focus-visible { outline: 1px solid var(--red-hi); outline-offset: 4px; }
+  .wrap { max-width: 1184px; margin: 0 auto; padding: 0 32px; position: relative; }
+  .label { display: block; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--red-hi); }
+  .red { color: var(--red-hi); }
+
+  /* HUD corner brackets */
+  .hud { position: relative; }
+  .hud::before, .hud::after { content: ''; position: absolute; width: 8px; height: 8px; border: 0 solid var(--red-hi); pointer-events: none; }
+  .hud::before { top: 0; left: 0; border-width: 1px 0 0 1px; }
+  .hud::after { bottom: 0; right: 0; border-width: 0 1px 1px 0; }
+
+  .progress { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 80; transform-origin: 0 50%; transform: scaleX(0); background: var(--red-hi); box-shadow: 0 0 8px var(--glow); }
+  .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: var(--d, 0s); }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  /* ---------- Hero ---------- */
+  .hero { position: relative; overflow: hidden; padding: 32px 0 48px; isolation: isolate; }
+  .hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(56% 64% at 88% 0%, rgba(194, 42, 31, .28), transparent 72%); }
+  .scan { position: absolute; left: 0; right: 0; height: 1px; top: 0; z-index: -1; background: linear-gradient(90deg, transparent, var(--red-hi) 50%, transparent); opacity: .5; animation: scan 8s linear infinite; }
+  @keyframes scan { from { top: 0; } to { top: 100%; } }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 40px; }
+  .mark { display: flex; align-items: center; gap: 16px; }
+  .mark b { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 4px; background: rgba(194, 42, 31, .14); box-shadow: inset 0 0 0 1px var(--line-red); font-size: 14px; line-height: 24px; font-weight: 300; letter-spacing: .12em; padding-left: .12em; }
+  .mark .label { color: var(--beige-2); }
+  .status { display: flex; align-items: center; gap: 8px; }
+  .status .label { color: var(--beige-3); }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red-hi); animation: pulse 2s ease-in-out infinite; flex-shrink: 0; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 var(--glow); } 50% { box-shadow: 0 0 0 4px rgba(229, 72, 59, 0); } }
+  .hero-in { display: grid; gap: 32px; padding-top: 48px; align-items: end; }
+  h1 { font-weight: 200; font-size: 48px; line-height: 56px; letter-spacing: .06em; text-transform: uppercase; margin: 16px 0 32px; }
+  h1 span { display: block; }
+  .lede { max-width: 560px; font-size: 16px; line-height: 24px; font-weight: 300; color: var(--beige-2); }
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 32px; max-width: 720px; }
+  .stat { padding: 16px; border-radius: 4px; background: var(--bg-1); box-shadow: inset 0 0 0 1px var(--line); }
+  .stat b { display: block; font-size: 32px; line-height: 40px; font-weight: 200; }
+  .stat .label { margin-top: 8px; color: var(--beige-3); letter-spacing: .16em; }
+  .cta { margin-top: 32px; display: inline-flex; align-items: center; gap: 16px; height: 48px; padding: 0 16px 0 24px; border-radius: 4px; background: var(--red); box-shadow: 0 0 24px var(--glow); font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; transition: box-shadow .3s, background .3s; }
+  .cta:hover { background: var(--red-hi); box-shadow: 0 0 32px var(--glow); }
+  .cta svg { width: 16px; height: 16px; transition: transform .3s var(--ease); }
+  .cta:hover svg { transform: translateX(4px); }
+
+  .ring-card { display: none; padding: 24px; border-radius: 4px; background: rgba(26, 23, 22, .8); box-shadow: inset 0 0 0 1px var(--line); text-align: center; }
+  .ring-card .label { color: var(--beige-3); }
+  .ring { position: relative; width: 192px; height: 192px; margin: 16px auto; }
+  .ring svg { width: 192px; height: 192px; }
+  .ring .trk { fill: none; stroke: var(--line-2); stroke-width: 1; }
+  .ring .tick { fill: none; stroke: var(--line-2); stroke-width: 4; stroke-dasharray: 1 7; }
+  .ring .val { fill: none; stroke: var(--red-hi); stroke-width: 2; stroke-linecap: round; filter: drop-shadow(0 0 4px var(--glow)); transition: stroke-dashoffset .6s var(--ease); }
+  .ring-c { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+  .ring-c b { font-size: 48px; line-height: 48px; font-weight: 200; }
+  .ring-c .label { color: var(--beige-2); }
+  .ring-card .ring-day { color: var(--beige-2); }
+
+  /* Ticker */
+  .ticker { height: 40px; overflow: hidden; background: var(--bg-1); box-shadow: inset 0 1px 0 var(--line), inset 0 -1px 0 var(--line); }
+  .ticker-track { display: flex; width: max-content; animation: marq 48s linear infinite; }
+  .ticker span { font-size: 12px; line-height: 40px; font-weight: 400; letter-spacing: .24em; text-transform: uppercase; color: var(--beige-2); padding-left: 32px; white-space: nowrap; }
+  .ticker span::after { content: '//'; color: var(--red-hi); padding-left: 32px; }
+  @keyframes marq { to { transform: translateX(-50%); } }
+
+  /* ---------- Sections ---------- */
+  .sec { padding-top: 32px; }
+  .sec-head { margin-bottom: 24px; }
+  .sec-head h2 { margin-top: 8px; font-size: 24px; line-height: 32px; font-weight: 300; letter-spacing: .1em; text-transform: uppercase; }
+
+  .today { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px; padding: 24px; margin-bottom: 16px; border-radius: 4px; background: linear-gradient(100deg, rgba(194, 42, 31, .16), rgba(26, 23, 22, 0) 64%), var(--bg-1); box-shadow: inset 0 0 0 1px var(--line-red); }
+  .today .k { display: flex; align-items: center; gap: 8px; }
+  .today h3 { margin-top: 8px; font-size: 24px; line-height: 32px; font-weight: 300; letter-spacing: .04em; text-transform: uppercase; }
+  .today p { margin-top: 8px; color: var(--beige-2); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 4px; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; white-space: nowrap; transition: background .2s, color .2s; }
+  .btn.solid { background: var(--beige); color: var(--ink); }
+  .btn.solid:hover { background: var(--red-hi); color: var(--beige); }
+  .btn svg { width: 16px; height: 16px; }
+
+  .days { list-style: none; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+  .day { position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 0; border-radius: 4px; background: var(--bg-1); box-shadow: inset 0 0 0 1px var(--line); transition: box-shadow .25s, background .25s; }
+  .day:hover { box-shadow: inset 0 0 0 1px var(--line-2); }
+  .dow { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--beige-3); }
+  .dn { font-size: 32px; line-height: 32px; font-weight: 200; }
+  .dl { display: flex; align-items: center; gap: 4px; font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--beige-2); }
+  .dl svg { width: 12px; height: 12px; color: var(--red-hi); }
+  .day[data-day="d2"] .dn { color: var(--red-hi); }
+  .day.off { background: transparent; box-shadow: none; outline: 1px dashed var(--line-2); outline-offset: -1px; }
+  .day.off .dn { color: var(--beige-3); }
+  .day.is-today { background: linear-gradient(180deg, rgba(194, 42, 31, .22), var(--bg-1)); box-shadow: inset 0 0 0 1px var(--red-hi), 0 0 24px var(--glow); }
+  .day.is-today::before { content: 'Now'; position: absolute; top: -8px; left: 50%; transform: translateX(-50%); height: 16px; padding: 0 8px; border-radius: 2px; background: var(--red); font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--beige); }
+  .day.logged::after { content: ''; position: absolute; left: 8px; right: 8px; bottom: 0; height: 2px; background: var(--red-hi); box-shadow: 0 0 8px var(--glow); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 16px; font-size: 12px; line-height: 16px; letter-spacing: .06em; color: var(--beige-3); }
+  .legend b { color: var(--beige); }
+  .legend .two b { color: var(--red-hi); }
+
+  /* ---------- Session ---------- */
+  .tabbar { position: sticky; top: 0; z-index: 50; background: rgba(18, 16, 16, .9); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: 0 1px 0 var(--line); }
+  .tabbar .wrap { padding-top: 16px; padding-bottom: 16px; }
+  .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .tab { min-width: 0; height: 56px; padding: 8px 16px; border-radius: 4px; display: flex; flex-direction: column; justify-content: center; text-align: left; background: var(--bg-1); box-shadow: inset 0 0 0 1px var(--line-2); transition: background .25s, box-shadow .25s; }
+  .tab-n { font-size: 14px; line-height: 24px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; }
+  .tab-t { font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--beige-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tab[aria-selected="true"] { background: linear-gradient(100deg, rgba(194, 42, 31, .38), rgba(194, 42, 31, .1)); box-shadow: inset 0 0 0 1px var(--red-hi), 0 0 16px var(--glow); }
+  .tab[aria-selected="true"] .tab-t { color: var(--beige-2); }
+  .meter { display: flex; align-items: center; gap: 16px; margin-top: 16px; height: 40px; }
+  .mini { width: 40px; height: 40px; flex-shrink: 0; }
+  .mini .trk { fill: none; stroke: var(--line-2); stroke-width: 2; }
+  .mini .val { fill: none; stroke: var(--red-hi); stroke-width: 2; stroke-linecap: round; transition: stroke-dashoffset .5s var(--ease); }
+  .meter-txt { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--beige-3); white-space: nowrap; }
+  .meter-txt b { color: var(--beige); }
+  .meter-bar { flex: 1; height: 2px; background: var(--line-2); overflow: hidden; }
+  .meter-bar i { display: block; height: 100%; background: var(--red-hi); box-shadow: 0 0 8px var(--glow); transform-origin: 0 50%; transform: scaleX(0); transition: transform .5s var(--ease); }
+  .reset { height: 40px; padding: 0 8px; border-radius: 4px; box-shadow: inset 0 0 0 1px var(--line-2); font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--beige-3); white-space: nowrap; transition: all .2s; }
+  .reset:hover, .reset.armed { color: var(--beige); background: var(--red); box-shadow: none; }
+
+  .panel { padding-top: 32px; }
+  .day-head { display: grid; grid-template-columns: auto 1fr; gap: 16px 32px; align-items: start; margin-bottom: 32px; }
+  .day-big { font-size: 96px; line-height: 96px; font-weight: 100; letter-spacing: -.02em; color: var(--red-hi); text-shadow: 0 0 24px var(--glow); }
+  .day-title { margin-top: 8px; display: flex; flex-wrap: wrap; column-gap: 16px; font-size: 32px; line-height: 40px; font-weight: 300; letter-spacing: .08em; text-transform: uppercase; }
+  .day-title i { font-style: normal; font-weight: 100; color: var(--red-hi); }
+  .warm { margin-top: 16px; max-width: 640px; padding: 16px; border-radius: 4px; background: var(--bg-1); box-shadow: inset 0 0 0 1px var(--line); }
+  .warm p { margin-top: 8px; color: var(--beige-2); }
+  .swim-tag { margin-top: 8px; display: flex; align-items: center; gap: 8px; color: var(--beige-2); }
+  .swim-tag svg { width: 16px; height: 16px; color: var(--red-hi); flex-shrink: 0; }
+
+  .groups, .col { display: grid; gap: 32px; align-content: start; }
+  .g-head { display: flex; align-items: center; gap: 16px; min-height: 40px; margin-bottom: 16px; }
+  .g-idx { width: 40px; height: 40px; flex-shrink: 0; display: grid; place-items: center; border-radius: 4px; box-shadow: inset 0 0 0 1px var(--line-red); font-size: 14px; line-height: 24px; font-weight: 300; color: var(--red-hi); transition: background .3s, color .3s; }
+  .g-title { min-width: 0; }
+  .g-head h3 { font-size: 20px; line-height: 24px; font-weight: 300; letter-spacing: .12em; text-transform: uppercase; }
+  .g-sub { display: block; font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--red-hi); }
+  .g-meta { margin-left: auto; font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--beige-3); white-space: nowrap; }
+  .g-done { color: var(--beige); }
+  .group.complete .g-idx { background: var(--red); color: var(--beige); box-shadow: 0 0 16px var(--glow); }
+  .ex-list { display: grid; gap: 8px; }
+
+  .ex { position: relative; padding: 16px; border-radius: 4px; background: var(--bg-1); box-shadow: inset 0 0 0 1px var(--line); transition: box-shadow .3s, background .3s; }
+  .ex:hover { box-shadow: inset 0 0 0 1px var(--line-2); }
+  .ex.done { background: linear-gradient(100deg, rgba(194, 42, 31, .14), var(--bg-1) 64%); box-shadow: inset 0 0 0 1px var(--line-red); }
+  .ex-top { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 8px; align-items: start; }
+  .ex-no { font-size: 12px; line-height: 24px; font-weight: 500; letter-spacing: .04em; color: var(--red-hi); }
+  .ex-name { font-size: 16px; line-height: 24px; font-weight: 500; }
+  .ex-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 8px; font-size: 12px; line-height: 16px; letter-spacing: .04em; color: var(--beige-3); }
+  .ex-meta b { color: var(--beige-2); }
+  .rest { display: inline-flex; align-items: center; gap: 4px; height: 16px; padding: 0 8px; border-radius: 2px; box-shadow: inset 0 0 0 1px var(--line-2); font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--beige-3); white-space: nowrap; }
+  .rest.heavy { color: var(--red-hi); box-shadow: inset 0 0 0 1px var(--line-red); }
+  .rest svg { width: 8px; height: 8px; }
+  .yt { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 16px; border-radius: 4px; box-shadow: inset 0 0 0 1px var(--line-red); font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--red-hi); transition: background .2s, color .2s, opacity .2s; }
+  .yt svg { width: 8px; height: 8px; fill: currentColor; transform: scale(1.5); }
+  .yt:hover { background: var(--red); color: var(--beige); }
+  .sets { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; padding-left: 32px; }
+  .set { min-width: 64px; height: 48px; padding: 8px; border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line-2); user-select: none; transition: background .2s, box-shadow .2s, transform .15s; }
+  .set small { font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .16em; color: var(--beige-3); }
+  .set b { font-size: 14px; line-height: 16px; font-weight: 400; }
+  .set:hover { box-shadow: inset 0 0 0 1px var(--line-red); }
+  .set:active { transform: scale(.96); }
+  .set[aria-pressed="true"] { background: var(--red); box-shadow: inset 0 0 0 1px var(--red-hi), 0 0 16px var(--glow); }
+  .set[aria-pressed="true"] small { color: rgba(244, 236, 223, .72); }
+  .ex-check { position: absolute; top: 16px; right: 16px; width: 32px; height: 32px; padding: 8px; border-radius: 4px; background: var(--red); color: var(--beige); opacity: 0; transform: scale(.5); transition: opacity .3s, transform .4s var(--ease); pointer-events: none; }
+  .ex.done .ex-check { opacity: 1; transform: none; }
+  .ex.done .yt { opacity: 0; pointer-events: none; }
+  .note { margin-top: 8px; padding: 8px 16px; border-radius: 4px; background: rgba(194, 42, 31, .08); box-shadow: inset 1px 0 0 var(--red-hi); color: var(--beige-2); }
+
+  /* ---------- Rules (parchment) ---------- */
+  .light { margin-top: 32px; padding: 32px 0; background: var(--paper); color: var(--ink); position: relative; }
+  .light::before { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(18, 16, 16, .04) 1px, transparent 1px), linear-gradient(90deg, rgba(18, 16, 16, .04) 1px, transparent 1px); background-size: 32px 32px; }
+  .light .label { color: var(--red); }
+  .rules { display: grid; gap: 16px; position: relative; }
+  .rule { position: relative; padding: 24px; border-radius: 4px; background: var(--paper-1); box-shadow: inset 0 0 0 1px var(--sand); }
+  .rule-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .rule-no { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .16em; color: var(--red); }
+  .rule-chip { height: 16px; padding: 0 8px; border-radius: 2px; background: var(--ink); font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--beige); }
+  .rule h3 { margin-top: 16px; font-size: 20px; line-height: 24px; font-weight: 300; letter-spacing: .08em; text-transform: uppercase; }
+  .rule p { margin-top: 8px; color: var(--ink-2); }
+
+  /* ---------- Straight talk ---------- */
+  .truth { display: grid; gap: 16px; }
+  .card { padding: 24px; border-radius: 4px; background: var(--bg-1); box-shadow: inset 0 0 0 1px var(--line); }
+  .card.hot { background: linear-gradient(140deg, rgba(194, 42, 31, .22), var(--bg-1) 64%); box-shadow: inset 0 0 0 1px var(--line-red); }
+  .card h3 { margin-top: 8px; font-size: 24px; line-height: 32px; font-weight: 300; letter-spacing: .04em; text-transform: uppercase; }
+  .card p { margin-top: 16px; color: var(--beige-2); }
+  .card p + p { margin-top: 8px; }
+
+  /* ---------- Footer ---------- */
+  footer { margin-top: 32px; padding: 32px 0; }
+  .f-big { font-size: 32px; line-height: 40px; font-weight: 200; letter-spacing: .06em; text-transform: uppercase; }
+  .f-big span { display: block; }
+  .f-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; margin-top: 32px; }
+  .f-row .label { color: var(--beige-3); }
+  .f-row a.label:hover { color: var(--red-hi); }
+
+  /* ---------- Rest timer dock ---------- */
+  .dock { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 70; width: min(688px, calc(100% - 16px)); height: 64px; border-radius: 4px; overflow: hidden; background: rgba(26, 23, 22, .94); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: inset 0 0 0 1px var(--line-2), 0 16px 48px -16px #000; transition: box-shadow .3s; }
+  .dock-in { display: flex; align-items: center; gap: 16px; height: 64px; padding: 8px 8px 8px 16px; }
+  .dock-id { min-width: 0; }
+  .dock-lbl { display: block; font-size: 10px; line-height: 16px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--beige-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 240px; }
+  .dock-clock { display: block; font-size: 32px; line-height: 32px; font-weight: 200; letter-spacing: .04em; }
+  .dock-btns { margin-left: auto; display: flex; gap: 8px; }
+  .db { height: 48px; min-width: 48px; padding: 0 16px; border-radius: 4px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line-2); font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; transition: background .2s, box-shadow .2s; }
+  .db:hover { box-shadow: inset 0 0 0 1px var(--line-red); }
+  .db.primary { background: var(--red); box-shadow: 0 0 16px var(--glow); }
+  .db[aria-pressed="true"] { color: var(--red-hi); box-shadow: inset 0 0 0 1px var(--line-red); }
+  .db[aria-pressed="false"] { color: var(--beige-3); }
+  .dock-bar { position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: var(--red-hi); box-shadow: 0 0 8px var(--glow); transform-origin: 0 50%; transform: scaleX(0); }
+  .run-only { display: none; }
+  .dock[data-state="run"] .idle-only, .dock[data-state="done"] .idle-only { display: none; }
+  .dock[data-state="run"] .run-only, .dock[data-state="done"] .run-only { display: flex; }
+  .dock[data-state="run"] { box-shadow: inset 0 0 0 1px var(--line-red), 0 16px 48px -16px #000; }
+  .dock[data-state="done"] { box-shadow: inset 0 0 0 1px var(--red-hi), 0 0 32px var(--glow); animation: flash .5s ease-in-out 4 alternate; }
+  .dock[data-state="done"] .dock-clock { color: var(--red-hi); }
+  @keyframes flash { to { background: rgba(122, 26, 26, .94); } }
+
+  /* 8px grid overlay (press g) */
+  #g8 { position: fixed; inset: 0; z-index: 200; pointer-events: none; display: none; background-image: linear-gradient(rgba(229, 72, 59, .22) 1px, transparent 1px), linear-gradient(90deg, rgba(229, 72, 59, .22) 1px, transparent 1px); background-size: 8px 8px; }
+  .grid8 #g8 { display: block; }
+
+  /* ---------- Responsive ---------- */
+  @media (min-width: 720px) {
+    h1 { font-size: 80px; line-height: 88px; }
+    .sec-head h2 { font-size: 32px; line-height: 40px; }
+    .rules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .truth { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .f-big { font-size: 48px; line-height: 56px; }
+  }
+  @media (min-width: 980px) {
+    h1 { font-size: 104px; line-height: 112px; }
+    .hero-in { grid-template-columns: minmax(0, 1fr) 288px; }
+    .ring-card { display: block; }
+    .groups { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+    .rules { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .rules .rule:first-child { grid-row: span 2; display: flex; flex-direction: column; background: var(--ink); color: var(--beige); box-shadow: none; }
+    .rules .rule:first-child .rule-top { margin-bottom: auto; }
+    .rules .rule:first-child .rule-no { color: var(--red-hi); }
+    .rules .rule:first-child .rule-chip { background: var(--red); }
+    .rules .rule:first-child h3 { margin-top: 48px; font-size: 32px; line-height: 40px; font-weight: 200; }
+    .rules .rule:first-child p { color: var(--beige-2); }
+    .tabbar .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+    .meter { margin-top: 0; }
+  }
+  @media (max-width: 600px) {
+    .wrap { padding: 0 16px; }
+    .status { display: none; }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .today { grid-template-columns: 1fr; padding: 16px; }
+    .today .btn { justify-self: start; }
+    .days { gap: 4px; }
+    .day { padding: 16px 0 8px; }
+    .dow { font-size: 10px; letter-spacing: .1em; }
+    .dn { font-size: 20px; line-height: 32px; letter-spacing: 0; }
+    .dl { font-size: 8px; letter-spacing: .08em; }
+    .dl svg { display: none; }
+    .tab { height: 64px; }
+    .tab-n { line-height: 16px; }
+    .tab-t { white-space: normal; font-size: 8px; letter-spacing: .08em; }
+    .day-head { grid-template-columns: 1fr; gap: 8px; }
+    .day-big { font-size: 48px; line-height: 48px; }
+    .day-title { font-size: 24px; line-height: 32px; column-gap: 8px; }
+    .sets { padding-left: 0; }
+    .set { flex: 1 1 0; min-width: 0; max-width: 96px; }
+    .dock-in { gap: 8px; padding-left: 16px; }
+    .dock-lbl { max-width: 120px; }
+    .dock-clock { font-size: 24px; }
+    .db { padding: 0 8px; min-width: 40px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+    .js .reveal { opacity: 1; transform: none; }
+    .scan { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="hero">
+  <span class="scan" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="topbar">
+      <span class="mark"><b>HP</b><span class="label">Gym routine</span></span>
+      <span class="status"><span class="dot"></span><span class="label" id="clock-now">Program active</span></span>
+    </div>
+    <div class="hero-in">
+      <div>
+        <p class="label">The training blueprint · 6-day strength &amp; core</p>
+        <h1><span>Hetansh</span><span class="red">Pandya</span></h1>
+        <p class="lede">A repeatable two-day split. Repeat Days 1–2 across six gym days, swim three times a week, rest on Sunday.</p>
+        <div class="stats">
+          <div class="stat hud"><b>06</b><span class="label">Gym days</span></div>
+          <div class="stat"><b>02</b><span class="label">Day split</span></div>
+          <div class="stat"><b>37</b><span class="label">Exercises</span></div>
+          <div class="stat"><b>03</b><span class="label">Swims / wk</span></div>
+        </div>
+        <a class="cta" href="#session" id="cta"><span id="cta-t">Start today's session</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <aside class="ring-card hud" aria-label="Today's progress">
+        <span class="label" id="ring-k">Today</span>
+        <div class="ring">
+          <svg viewBox="0 0 192 192" aria-hidden="true">
+            <circle class="tick" cx="96" cy="96" r="92"/>
+            <circle class="trk" cx="96" cy="96" r="80"/>
+            <circle class="val" id="ring-val" cx="96" cy="96" r="80" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 96 96)"/>
+          </svg>
+          <div class="ring-c"><b id="ring-pct">0%</b><span class="label" id="ring-sets">0 / 0 sets</span></div>
+        </div>
+        <span class="label ring-day" id="ring-day">Day 01</span>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Train smart</span><span>Progress consistently</span><span>No forced reps</span><span>Earn the load</span><span>Recover hard</span>
+    <span>Train smart</span><span>Progress consistently</span><span>No forced reps</span><span>Earn the load</span><span>Recover hard</span>
+  </div>
+</div>
+
+<main>
+  <section class="sec" id="week">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">01 / Schedule</span><h2>Weekly flow</h2></div>
+      <div class="today hud reveal" id="today">
+        <div>
+          <span class="label k"><span class="dot"></span><span id="today-kt">This week</span></span>
+          <h3 id="today-h">Pick your day below</h3>
+          <p id="today-p">Day 01 on Mon / Wed / Fri with a swim, Day 02 on Tue / Thu / Sat.</p>
+        </div>
+        <a class="btn solid" href="#session" id="today-go"><span id="today-gt">Open</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <ol class="days reveal"><li><button class="day" type="button" data-dow="1" data-day="d1" aria-label="Mon: Day 1 plus swim"><span class="dow">Mon</span><span class="dn">01</span><span class="dl"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 10c2 0 2-1.6 4-1.6S8 10 10 10s2-1.6 4-1.6S16 10 18 10s2-1.6 4-1.6M2 16c2 0 2-1.6 4-1.6S8 16 10 16s2-1.6 4-1.6S16 16 18 16s2-1.6 4-1.6"/></svg>Swim</span></button></li><li><button class="day" type="button" data-dow="2" data-day="d2" aria-label="Tue: Day 2"><span class="dow">Tue</span><span class="dn">02</span><span class="dl">Lift</span></button></li><li><button class="day" type="button" data-dow="3" data-day="d1" aria-label="Wed: Day 1 plus swim"><span class="dow">Wed</span><span class="dn">01</span><span class="dl"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 10c2 0 2-1.6 4-1.6S8 10 10 10s2-1.6 4-1.6S16 10 18 10s2-1.6 4-1.6M2 16c2 0 2-1.6 4-1.6S8 16 10 16s2-1.6 4-1.6S16 16 18 16s2-1.6 4-1.6"/></svg>Swim</span></button></li><li><button class="day" type="button" data-dow="4" data-day="d2" aria-label="Thu: Day 2"><span class="dow">Thu</span><span class="dn">02</span><span class="dl">Lift</span></button></li><li><button class="day" type="button" data-dow="5" data-day="d1" aria-label="Fri: Day 1 plus swim"><span class="dow">Fri</span><span class="dn">01</span><span class="dl"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 10c2 0 2-1.6 4-1.6S8 10 10 10s2-1.6 4-1.6S16 10 18 10s2-1.6 4-1.6M2 16c2 0 2-1.6 4-1.6S8 16 10 16s2-1.6 4-1.6S16 16 18 16s2-1.6 4-1.6"/></svg>Swim</span></button></li><li><button class="day" type="button" data-dow="6" data-day="d2" aria-label="Sat: Day 2"><span class="dow">Sat</span><span class="dn">02</span><span class="dl">Lift</span></button></li><li><button class="day off" type="button" data-dow="0" data-day="" aria-label="Sun: Rest day"><span class="dow">Sun</span><span class="dn">—</span><span class="dl">Rest</span></button></li></ol>
+      <div class="legend reveal">
+        <span><b>01</b> Legs · Shoulders · Biceps · Abs</span>
+        <span class="two"><b>02</b> Chest · Back · Triceps · Abs</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="session" aria-label="Training session">
+    <div class="wrap"><div class="sec-head reveal"><span class="label">02 / Session</span><h2>The work</h2></div></div>
+    <div class="tabbar">
+      <div class="wrap">
+        <div class="tabs" role="tablist" aria-label="Training day"><button class="tab" type="button" role="tab" id="tab-d1" aria-controls="panel-d1" aria-selected="true" tabindex="0" data-day="d1"><span class="tab-n">Day 01</span><span class="tab-t">Legs · Shoulders · Biceps · Abs</span></button><button class="tab" type="button" role="tab" id="tab-d2" aria-controls="panel-d2" aria-selected="false" tabindex="-1" data-day="d2"><span class="tab-n">Day 02</span><span class="tab-t">Chest · Back · Triceps · Abs</span></button></div>
+        <div class="meter">
+          <svg class="mini" viewBox="0 0 40 40" aria-hidden="true"><circle class="trk" cx="20" cy="20" r="18"/><circle class="val" id="mini-val" cx="20" cy="20" r="18" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 20 20)"/></svg>
+          <span class="meter-txt" id="meter-txt"><b>0</b> / 0 sets</span>
+          <div class="meter-bar"><i id="meter-fill"></i></div>
+          <button class="reset" type="button" id="reset">Reset</button>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="panel" id="panel-d1" role="tabpanel" aria-labelledby="tab-d1" data-total="52">
+        <div class="day-head reveal">
+          <span class="day-big" aria-hidden="true">01</span>
+          <div class="day-copy">
+            <p class="label">Day 01 · 19 exercises · 52 sets</p>
+            <h2 class="day-title"><span>Legs</span><i>/</i><span>Shoulders</span><i>/</i><span>Biceps</span><i>/</i><span>Abs</span></h2>
+            <div class="warm"><b class="label">Warm-up</b><p>7 minutes stationary bike + 2–3 lighter ramp-up sets before the first heavy lift.</p></div>
+            <p class="swim-tag"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 10c2 0 2-1.6 4-1.6S8 10 10 10s2-1.6 4-1.6S16 10 18 10s2-1.6 4-1.6M2 16c2 0 2-1.6 4-1.6S8 16 10 16s2-1.6 4-1.6S16 16 18 16s2-1.6 4-1.6"/></svg><span><b>+ Swim</b> on Mon / Wed / Fri, easy to moderate</span></p>
+          </div>
+        </div>
+        <div class="groups"><div class="col">
+        <section class="group reveal" data-sets="21">
+          <header class="g-head">
+            <span class="g-idx">A</span>
+            <div class="g-title"><h3>Legs</h3></div>
+            <span class="g-meta"><span class="g-done">0</span> / 21 sets</span>
+          </header>
+          <div class="ex-list">
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">01</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Bodyweight squats</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>20</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Bodyweight+squats+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Bodyweight squats form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g0-e0-s0" aria-pressed="false" aria-label="Bodyweight squats, set 1, 20"><small>S1</small><b>20</b></button><button class="set" type="button" data-id="d1-g0-e0-s1" aria-pressed="false" aria-label="Bodyweight squats, set 2, 20"><small>S2</small><b>20</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">02</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Dumbbell full squats</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12 · 10 · 8</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Dumbbell+full+squats+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Dumbbell full squats form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g0-e1-s0" aria-pressed="false" aria-label="Dumbbell full squats, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d1-g0-e1-s1" aria-pressed="false" aria-label="Dumbbell full squats, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d1-g0-e1-s2" aria-pressed="false" aria-label="Dumbbell full squats, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">03</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Walking lunges</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12</b> reps / leg</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Walking+lunges+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Walking lunges form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g0-e2-s0" aria-pressed="false" aria-label="Walking lunges, set 1, 12/leg"><small>S1</small><b>12/leg</b></button><button class="set" type="button" data-id="d1-g0-e2-s1" aria-pressed="false" aria-label="Walking lunges, set 2, 12/leg"><small>S2</small><b>12/leg</b></button><button class="set" type="button" data-id="d1-g0-e2-s2" aria-pressed="false" aria-label="Walking lunges, set 3, 12/leg"><small>S3</small><b>12/leg</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">04</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Leg press</h4>
+                <p class="ex-meta"><span><b>4</b> sets</span><span><b>12 · 10 · 8 · 8</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Leg+press+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Leg press form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g0-e3-s0" aria-pressed="false" aria-label="Leg press, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d1-g0-e3-s1" aria-pressed="false" aria-label="Leg press, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d1-g0-e3-s2" aria-pressed="false" aria-label="Leg press, set 3, 8"><small>S3</small><b>8</b></button><button class="set" type="button" data-id="d1-g0-e3-s3" aria-pressed="false" aria-label="Leg press, set 4, 8"><small>S4</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">05</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Romanian deadlift</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>10 · 8 · 8</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Romanian+deadlift+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Romanian deadlift form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g0-e4-s0" aria-pressed="false" aria-label="Romanian deadlift, set 1, 10"><small>S1</small><b>10</b></button><button class="set" type="button" data-id="d1-g0-e4-s1" aria-pressed="false" aria-label="Romanian deadlift, set 2, 8"><small>S2</small><b>8</b></button><button class="set" type="button" data-id="d1-g0-e4-s2" aria-pressed="false" aria-label="Romanian deadlift, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">06</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Leg curl</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12 · 10 · 10</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Leg+curl+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Leg curl form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g0-e5-s0" aria-pressed="false" aria-label="Leg curl, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d1-g0-e5-s1" aria-pressed="false" aria-label="Leg curl, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d1-g0-e5-s2" aria-pressed="false" aria-label="Leg curl, set 3, 10"><small>S3</small><b>10</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">07</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Standing calf raises</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>15 · 12 · 12</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Standing+calf+raises+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Standing calf raises form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g0-e6-s0" aria-pressed="false" aria-label="Standing calf raises, set 1, 15"><small>S1</small><b>15</b></button><button class="set" type="button" data-id="d1-g0-e6-s1" aria-pressed="false" aria-label="Standing calf raises, set 2, 12"><small>S2</small><b>12</b></button><button class="set" type="button" data-id="d1-g0-e6-s2" aria-pressed="false" aria-label="Standing calf raises, set 3, 12"><small>S3</small><b>12</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          </div>
+          
+        </section>
+        <section class="group reveal" data-sets="12">
+          <header class="g-head">
+            <span class="g-idx">B</span>
+            <div class="g-title"><h3>Shoulders</h3></div>
+            <span class="g-meta"><span class="g-done">0</span> / 12 sets</span>
+          </header>
+          <div class="ex-list">
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">01</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Barbell shoulder press</h4>
+                <p class="ex-meta"><span><b>4</b> sets</span><span><b>12 · 10 · 8 · 6</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Barbell+shoulder+press+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Barbell shoulder press form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g1-e0-s0" aria-pressed="false" aria-label="Barbell shoulder press, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d1-g1-e0-s1" aria-pressed="false" aria-label="Barbell shoulder press, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d1-g1-e0-s2" aria-pressed="false" aria-label="Barbell shoulder press, set 3, 8"><small>S3</small><b>8</b></button><button class="set" type="button" data-id="d1-g1-e0-s3" aria-pressed="false" aria-label="Barbell shoulder press, set 4, 6"><small>S4</small><b>6</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">02</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Dumbbell lateral raise</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>15 · 12 · 10</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Dumbbell+lateral+raise+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Dumbbell lateral raise form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g1-e1-s0" aria-pressed="false" aria-label="Dumbbell lateral raise, set 1, 15"><small>S1</small><b>15</b></button><button class="set" type="button" data-id="d1-g1-e1-s1" aria-pressed="false" aria-label="Dumbbell lateral raise, set 2, 12"><small>S2</small><b>12</b></button><button class="set" type="button" data-id="d1-g1-e1-s2" aria-pressed="false" aria-label="Dumbbell lateral raise, set 3, 10"><small>S3</small><b>10</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">03</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Rear-delt fly</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>15 · 12 · 12</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Rear-delt+fly+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Rear-delt fly form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g1-e2-s0" aria-pressed="false" aria-label="Rear-delt fly, set 1, 15"><small>S1</small><b>15</b></button><button class="set" type="button" data-id="d1-g1-e2-s1" aria-pressed="false" aria-label="Rear-delt fly, set 2, 12"><small>S2</small><b>12</b></button><button class="set" type="button" data-id="d1-g1-e2-s2" aria-pressed="false" aria-label="Rear-delt fly, set 3, 12"><small>S3</small><b>12</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">04</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Cable upright row*</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>12 · 10</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Cable+upright+row+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Cable upright row form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g1-e3-s0" aria-pressed="false" aria-label="Cable upright row, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d1-g1-e3-s1" aria-pressed="false" aria-label="Cable upright row, set 2, 10"><small>S2</small><b>10</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          </div>
+          <p class="note"><b>*Upright rows:</b> use a comfortable grip and pain-free range; substitute cable lateral raises if shoulders feel irritated.</p>
+        </section></div><div class="col">
+        <section class="group reveal" data-sets="11">
+          <header class="g-head">
+            <span class="g-idx">C</span>
+            <div class="g-title"><h3>Biceps</h3></div>
+            <span class="g-meta"><span class="g-done">0</span> / 11 sets</span>
+          </header>
+          <div class="ex-list">
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">01</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Dumbbell / cable curl</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12 · 10 · 8</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Dumbbell+%2F+cable+curl+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Dumbbell / cable curl form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g2-e0-s0" aria-pressed="false" aria-label="Dumbbell / cable curl, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d1-g2-e0-s1" aria-pressed="false" aria-label="Dumbbell / cable curl, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d1-g2-e0-s2" aria-pressed="false" aria-label="Dumbbell / cable curl, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">02</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Hammer curl</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12 · 10 · 8</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Hammer+curl+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Hammer curl form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g2-e1-s0" aria-pressed="false" aria-label="Hammer curl, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d1-g2-e1-s1" aria-pressed="false" aria-label="Hammer curl, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d1-g2-e1-s2" aria-pressed="false" aria-label="Hammer curl, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">03</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Barbell curl</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12 · 10 · 8</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Barbell+curl+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Barbell curl form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g2-e2-s0" aria-pressed="false" aria-label="Barbell curl, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d1-g2-e2-s1" aria-pressed="false" aria-label="Barbell curl, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d1-g2-e2-s2" aria-pressed="false" aria-label="Barbell curl, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">04</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Concentration curl</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>12</b> reps / arm</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Concentration+curl+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Concentration curl form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g2-e3-s0" aria-pressed="false" aria-label="Concentration curl, set 1, 12/arm"><small>S1</small><b>12/arm</b></button><button class="set" type="button" data-id="d1-g2-e3-s1" aria-pressed="false" aria-label="Concentration curl, set 2, 12/arm"><small>S2</small><b>12/arm</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          </div>
+          
+        </section>
+        <section class="group reveal" data-sets="8">
+          <header class="g-head">
+            <span class="g-idx">D</span>
+            <div class="g-title"><h3>Hardcore Abs A</h3><span class="g-sub">Weighted focus</span></div>
+            <span class="g-meta"><span class="g-done">0</span> / 8 sets</span>
+          </header>
+          <div class="ex-list">
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">01</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Kneeling cable crunch</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>12–15</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Kneeling+cable+crunch+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Kneeling cable crunch form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g3-e0-s0" aria-pressed="false" aria-label="Kneeling cable crunch, set 1, 12–15"><small>S1</small><b>12–15</b></button><button class="set" type="button" data-id="d1-g3-e0-s1" aria-pressed="false" aria-label="Kneeling cable crunch, set 2, 12–15"><small>S2</small><b>12–15</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">02</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Hanging knee / leg raise</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>10–15</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Hanging+knee+%2F+leg+raise+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Hanging knee / leg raise form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g3-e1-s0" aria-pressed="false" aria-label="Hanging knee / leg raise, set 1, 10–15"><small>S1</small><b>10–15</b></button><button class="set" type="button" data-id="d1-g3-e1-s1" aria-pressed="false" aria-label="Hanging knee / leg raise, set 2, 10–15"><small>S2</small><b>10–15</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">03</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Ab-wheel rollout</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>8–12</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Ab-wheel+rollout+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Ab-wheel rollout form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g3-e2-s0" aria-pressed="false" aria-label="Ab-wheel rollout, set 1, 8–12"><small>S1</small><b>8–12</b></button><button class="set" type="button" data-id="d1-g3-e2-s1" aria-pressed="false" aria-label="Ab-wheel rollout, set 2, 8–12"><small>S2</small><b>8–12</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">04</span>
+              <div class="ex-main">
+                <h4 class="ex-name">RKC plank</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>30–40 sec</b> hold</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=RKC+plank+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch RKC plank form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d1-g3-e3-s0" aria-pressed="false" aria-label="RKC plank, set 1, 30–40s"><small>S1</small><b>30–40s</b></button><button class="set" type="button" data-id="d1-g3-e3-s1" aria-pressed="false" aria-label="RKC plank, set 2, 30–40s"><small>S2</small><b>30–40s</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          </div>
+          <p class="note"><b>Abs A:</b> make each rep controlled. Stop 1–2 reps before form breaks; do not swing on hanging raises or let the lower back arch during rollouts.</p>
+        </section></div>
+        </div>
+      </div>
+      <div class="panel" id="panel-d2" role="tabpanel" aria-labelledby="tab-d2" data-total="45" hidden>
+        <div class="day-head reveal">
+          <span class="day-big" aria-hidden="true">02</span>
+          <div class="day-copy">
+            <p class="label">Day 02 · 18 exercises · 45 sets</p>
+            <h2 class="day-title"><span>Chest</span><i>/</i><span>Back</span><i>/</i><span>Triceps</span><i>/</i><span>Abs</span></h2>
+            <div class="warm"><b class="label">Warm-up</b><p>5–7 minutes easy cardio, shoulder mobility and 2–3 progressive warm-up sets for bench press.</p></div>
+            
+          </div>
+        </div>
+        <div class="groups"><div class="col">
+        <section class="group reveal" data-sets="14">
+          <header class="g-head">
+            <span class="g-idx">A</span>
+            <div class="g-title"><h3>Chest</h3></div>
+            <span class="g-meta"><span class="g-done">0</span> / 14 sets</span>
+          </header>
+          <div class="ex-list">
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">01</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Push-ups</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>20–25</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Push-ups+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Push-ups form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g0-e0-s0" aria-pressed="false" aria-label="Push-ups, set 1, 20–25"><small>S1</small><b>20–25</b></button><button class="set" type="button" data-id="d2-g0-e0-s1" aria-pressed="false" aria-label="Push-ups, set 2, 20–25"><small>S2</small><b>20–25</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">02</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Barbell bench press</h4>
+                <p class="ex-meta"><span><b>4</b> sets</span><span><b>12 · 10 · 8 · 6</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Barbell+bench+press+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Barbell bench press form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g0-e1-s0" aria-pressed="false" aria-label="Barbell bench press, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d2-g0-e1-s1" aria-pressed="false" aria-label="Barbell bench press, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d2-g0-e1-s2" aria-pressed="false" aria-label="Barbell bench press, set 3, 8"><small>S3</small><b>8</b></button><button class="set" type="button" data-id="d2-g0-e1-s3" aria-pressed="false" aria-label="Barbell bench press, set 4, 6"><small>S4</small><b>6</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">03</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Incline dumbbell press</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12 · 10 · 8</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Incline+dumbbell+press+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Incline dumbbell press form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g0-e2-s0" aria-pressed="false" aria-label="Incline dumbbell press, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d2-g0-e2-s1" aria-pressed="false" aria-label="Incline dumbbell press, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d2-g0-e2-s2" aria-pressed="false" aria-label="Incline dumbbell press, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">04</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Hammer chest press</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12 · 10 · 8</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Hammer+chest+press+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Hammer chest press form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g0-e3-s0" aria-pressed="false" aria-label="Hammer chest press, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d2-g0-e3-s1" aria-pressed="false" aria-label="Hammer chest press, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d2-g0-e3-s2" aria-pressed="false" aria-label="Hammer chest press, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">05</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Cable / dumbbell fly</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>12–15</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Cable+%2F+dumbbell+fly+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Cable / dumbbell fly form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g0-e4-s0" aria-pressed="false" aria-label="Cable / dumbbell fly, set 1, 12–15"><small>S1</small><b>12–15</b></button><button class="set" type="button" data-id="d2-g0-e4-s1" aria-pressed="false" aria-label="Cable / dumbbell fly, set 2, 12–15"><small>S2</small><b>12–15</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          </div>
+          
+        </section>
+        <section class="group reveal" data-sets="13">
+          <header class="g-head">
+            <span class="g-idx">B</span>
+            <div class="g-title"><h3>Back</h3></div>
+            <span class="g-meta"><span class="g-done">0</span> / 13 sets</span>
+          </header>
+          <div class="ex-list">
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">01</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Pull-ups</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>8–12</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Pull-ups+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Pull-ups form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g1-e0-s0" aria-pressed="false" aria-label="Pull-ups, set 1, 8–12"><small>S1</small><b>8–12</b></button><button class="set" type="button" data-id="d2-g1-e0-s1" aria-pressed="false" aria-label="Pull-ups, set 2, 8–12"><small>S2</small><b>8–12</b></button><button class="set" type="button" data-id="d2-g1-e0-s2" aria-pressed="false" aria-label="Pull-ups, set 3, 8–12"><small>S3</small><b>8–12</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">02</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Lat pulldown</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12 · 10 · 8</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Lat+pulldown+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Lat pulldown form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g1-e1-s0" aria-pressed="false" aria-label="Lat pulldown, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d2-g1-e1-s1" aria-pressed="false" aria-label="Lat pulldown, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d2-g1-e1-s2" aria-pressed="false" aria-label="Lat pulldown, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">03</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Barbell row</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>10 · 8 · 8</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Barbell+row+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Barbell row form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g1-e2-s0" aria-pressed="false" aria-label="Barbell row, set 1, 10"><small>S1</small><b>10</b></button><button class="set" type="button" data-id="d2-g1-e2-s1" aria-pressed="false" aria-label="Barbell row, set 2, 8"><small>S2</small><b>8</b></button><button class="set" type="button" data-id="d2-g1-e2-s2" aria-pressed="false" aria-label="Barbell row, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">04</span>
+              <div class="ex-main">
+                <h4 class="ex-name">One-arm dumbbell row</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>12</b> reps / side</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=One-arm+dumbbell+row+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch One-arm dumbbell row form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g1-e3-s0" aria-pressed="false" aria-label="One-arm dumbbell row, set 1, 12/side"><small>S1</small><b>12/side</b></button><button class="set" type="button" data-id="d2-g1-e3-s1" aria-pressed="false" aria-label="One-arm dumbbell row, set 2, 12/side"><small>S2</small><b>12/side</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">05</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Face pulls</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>15</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Face+pulls+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Face pulls form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g1-e4-s0" aria-pressed="false" aria-label="Face pulls, set 1, 15"><small>S1</small><b>15</b></button><button class="set" type="button" data-id="d2-g1-e4-s1" aria-pressed="false" aria-label="Face pulls, set 2, 15"><small>S2</small><b>15</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          </div>
+          
+        </section></div><div class="col">
+        <section class="group reveal" data-sets="10">
+          <header class="g-head">
+            <span class="g-idx">C</span>
+            <div class="g-title"><h3>Triceps</h3></div>
+            <span class="g-meta"><span class="g-done">0</span> / 10 sets</span>
+          </header>
+          <div class="ex-list">
+          <article class="ex" data-rest="150">
+            <div class="ex-top">
+              <span class="ex-no">01</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Close-grip bench press</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>10 · 8 · 8</b> reps</span><span class="rest heavy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 2 4 14h7l-1.5 8L19 10h-7z"/></svg>Heavy · 2–3 min</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Close-grip+bench+press+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Close-grip bench press form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g2-e0-s0" aria-pressed="false" aria-label="Close-grip bench press, set 1, 10"><small>S1</small><b>10</b></button><button class="set" type="button" data-id="d2-g2-e0-s1" aria-pressed="false" aria-label="Close-grip bench press, set 2, 8"><small>S2</small><b>8</b></button><button class="set" type="button" data-id="d2-g2-e0-s2" aria-pressed="false" aria-label="Close-grip bench press, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">02</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Cable triceps pushdown</h4>
+                <p class="ex-meta"><span><b>3</b> sets</span><span><b>12 · 10 · 8</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Cable+triceps+pushdown+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Cable triceps pushdown form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g2-e1-s0" aria-pressed="false" aria-label="Cable triceps pushdown, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d2-g2-e1-s1" aria-pressed="false" aria-label="Cable triceps pushdown, set 2, 10"><small>S2</small><b>10</b></button><button class="set" type="button" data-id="d2-g2-e1-s2" aria-pressed="false" aria-label="Cable triceps pushdown, set 3, 8"><small>S3</small><b>8</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">03</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Lying dumbbell triceps extension</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>12 · 10</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Lying+dumbbell+triceps+extension+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Lying dumbbell triceps extension form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g2-e2-s0" aria-pressed="false" aria-label="Lying dumbbell triceps extension, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d2-g2-e2-s1" aria-pressed="false" aria-label="Lying dumbbell triceps extension, set 2, 10"><small>S2</small><b>10</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">04</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Overhead dumbbell extension</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>12</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Overhead+dumbbell+extension+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Overhead dumbbell extension form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g2-e3-s0" aria-pressed="false" aria-label="Overhead dumbbell extension, set 1, 12"><small>S1</small><b>12</b></button><button class="set" type="button" data-id="d2-g2-e3-s1" aria-pressed="false" aria-label="Overhead dumbbell extension, set 2, 12"><small>S2</small><b>12</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          </div>
+          
+        </section>
+        <section class="group reveal" data-sets="8">
+          <header class="g-head">
+            <span class="g-idx">D</span>
+            <div class="g-title"><h3>Hardcore Abs B</h3><span class="g-sub">Lower core + stability</span></div>
+            <span class="g-meta"><span class="g-done">0</span> / 8 sets</span>
+          </header>
+          <div class="ex-list">
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">01</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Reverse crunch (slow lowering)</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>12–15</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Reverse+crunch+%28slow+lowering%29+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Reverse crunch (slow lowering) form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g3-e0-s0" aria-pressed="false" aria-label="Reverse crunch (slow lowering), set 1, 12–15"><small>S1</small><b>12–15</b></button><button class="set" type="button" data-id="d2-g3-e0-s1" aria-pressed="false" aria-label="Reverse crunch (slow lowering), set 2, 12–15"><small>S2</small><b>12–15</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">02</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Captain&#x27;s-chair knee raise</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>10–15</b> reps</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Captain%27s-chair+knee+raise+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Captain&#x27;s-chair knee raise form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g3-e1-s0" aria-pressed="false" aria-label="Captain&#x27;s-chair knee raise, set 1, 10–15"><small>S1</small><b>10–15</b></button><button class="set" type="button" data-id="d2-g3-e1-s1" aria-pressed="false" aria-label="Captain&#x27;s-chair knee raise, set 2, 10–15"><small>S2</small><b>10–15</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">03</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Cable woodchop</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>12</b> reps / side</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Cable+woodchop+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Cable woodchop form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g3-e2-s0" aria-pressed="false" aria-label="Cable woodchop, set 1, 12/side"><small>S1</small><b>12/side</b></button><button class="set" type="button" data-id="d2-g3-e2-s1" aria-pressed="false" aria-label="Cable woodchop, set 2, 12/side"><small>S2</small><b>12/side</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          <article class="ex" data-rest="75">
+            <div class="ex-top">
+              <span class="ex-no">04</span>
+              <div class="ex-main">
+                <h4 class="ex-name">Hollow-body hold</h4>
+                <p class="ex-meta"><span><b>2</b> sets</span><span><b>20–40 sec</b> hold</span><span class="rest">Rest 60–90 s</span></p>
+              </div>
+              <a class="yt" href="https://www.youtube.com/results?search_query=Hollow-body+hold+exercise+proper+form" target="_blank" rel="noopener" aria-label="Watch Hollow-body hold form on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.6.6 0 0 0 .9.5l10.4-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z"/></svg><span>Form</span></a>
+            </div>
+            <div class="sets"><button class="set" type="button" data-id="d2-g3-e3-s0" aria-pressed="false" aria-label="Hollow-body hold, set 1, 20–40s"><small>S1</small><b>20–40s</b></button><button class="set" type="button" data-id="d2-g3-e3-s1" aria-pressed="false" aria-label="Hollow-body hold, set 2, 20–40s"><small>S2</small><b>20–40s</b></button></div>
+            <span class="ex-check"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </article>
+          </div>
+          
+        </section></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" id="rules">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">03 / Protocol</span><h2>Load, rest &amp; progression</h2></div>
+      <div class="rules"><article class="rule reveal" style="--d:0.00s">
+            <div class="rule-top"><span class="rule-no">01</span><span class="rule-chip">2–3 min</span></div>
+            <h3>Heavy compound lifts</h3>
+            <p>Rest 2–3 minutes. Keep 1–3 good reps in reserve; no forced reps.</p>
+          </article><article class="rule reveal" style="--d:0.06s">
+            <div class="rule-top"><span class="rule-no">02</span><span class="rule-chip">60–90 s</span></div>
+            <h3>Isolation exercises</h3>
+            <p>Rest 60–90 seconds. Use strict form and a controlled lowering phase.</p>
+          </article><article class="rule reveal" style="--d:0.12s">
+            <div class="rule-top"><span class="rule-no">03</span><span class="rule-chip">+ Load</span></div>
+            <h3>Progressive overload</h3>
+            <p>When every set reaches the top of the rep range cleanly, increase load slightly.</p>
+          </article><article class="rule reveal" style="--d:0.18s">
+            <div class="rule-top"><span class="rule-no">04</span><span class="rule-chip">M · W · F</span></div>
+            <h3>Swimming</h3>
+            <p>Keep Monday / Wednesday / Friday swims easy-to-moderate if lifting fatigue is high.</p>
+          </article><article class="rule reveal" style="--d:0.24s">
+            <div class="rule-top"><span class="rule-no">05</span><span class="rule-chip">Sunday</span></div>
+            <h3>Recovery</h3>
+            <p>Sunday is the planned rest day. Reduce sets if strength, sleep or joint comfort declines.</p>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="truth">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">04 / Straight talk</span><h2>Read this twice</h2></div>
+      <div class="truth">
+        <article class="card hot hud reveal">
+          <span class="label">Six-pack reality check</span>
+          <h3>Built in the gym. <span class="red">Revealed in the kitchen.</span></h3>
+          <p>Ab training builds stronger, thicker abdominal muscles, but it <strong>cannot selectively burn belly fat</strong>. Visible abs depend heavily on overall body-fat reduction, nutrition, sleep and consistency.</p>
+          <p>Aim for a <strong>sustainable calorie deficit</strong> and <strong>adequate protein</strong>; avoid crash diets or daily training to failure.</p>
+        </article>
+        <article class="card reveal" style="--d:.08s">
+          <span class="label">Frequency note</span>
+          <h3>Three times a week. Two sets. Clean.</h3>
+          <p>Because this two-day split repeats three times weekly, keep the abs working at the listed <strong>two sets per movement</strong> and avoid taking every set to failure.</p>
+          <p>If your core remains sore or performance drops, reduce the ab sets or take a recovery day.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-big"><span>Train smart.</span><span class="red">Progress consistently.</span></p>
+    <div class="f-row">
+      <span class="label">Hetansh Pandya · 6-day strength &amp; core program</span>
+      <a class="label" href="#top" id="to-top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<div class="dock" id="dock" data-state="idle" role="region" aria-label="Rest timer">
+  <div class="dock-in">
+    <div class="dock-id">
+      <span class="dock-lbl" id="dock-lbl">Rest timer</span>
+      <span class="dock-clock" id="clock">00:00</span>
+    </div>
+    <div class="dock-btns idle-only">
+      <button class="db" type="button" data-sec="60">60s</button>
+      <button class="db" type="button" data-sec="90">90s</button>
+      <button class="db" type="button" data-sec="120">2m</button>
+      <button class="db" type="button" data-sec="180">3m</button>
+      <button class="db" type="button" id="auto" aria-pressed="true" title="Start the rest timer automatically when you tick a set">Auto</button>
+    </div>
+    <div class="dock-btns run-only">
+      <button class="db" type="button" id="minus">−15</button>
+      <button class="db" type="button" id="plus">+15</button>
+      <button class="db primary" type="button" id="stop">Done</button>
+    </div>
+  </div>
+  <i class="dock-bar" id="dock-bar"></i>
+</div>
+<div id="g8" aria-hidden="true"></div>
+
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  root.classList.add('js');
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var smooth = reduce ? 'auto' : 'smooth';
+
+  /* ---- storage (this device only, best effort) ---- */
+  var LS = {
+    get: function (k) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function iso(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+
+  var now = new Date(), today = iso(now), dow = now.getDay();
+  var DAY_OF = ['', 'd1', 'd2', 'd1', 'd2', 'd1', 'd2'];
+  var NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var TITLES = { d1: 'Legs / Shoulders / Biceps / Abs', d2: 'Chest / Back / Triceps / Abs' };
+  var SET_KEY = 'hp-gym:sets:' + today, LOG_KEY = 'hp-gym:log', PREF_KEY = 'hp-gym:prefs';
+  try {
+    for (var i = localStorage.length - 1; i >= 0; i--) {
+      var k = localStorage.key(i);
+      if (k && k.indexOf('hp-gym:sets:') === 0 && k !== SET_KEY) localStorage.removeItem(k);
+    }
+  } catch (e) {}
+  var done = {};
+  (LS.get(SET_KEY) || []).forEach(function (id) { done[id] = 1; });
+  var log = LS.get(LOG_KEY) || {};
+  var prefs = LS.get(PREF_KEY) || { auto: true };
+  var todayKey = DAY_OF[dow];
+  var active = 'd1';
+
+  $('#clock-now').textContent = NAMES[dow].slice(0, 3) + ' · ' + pad(now.getDate()) + '.' + pad(now.getMonth() + 1) + ' · ' + (todayKey ? 'Training day' : 'Rest day');
+
+  /* ---- week strip ---- */
+  var monday = new Date(now); monday.setDate(now.getDate() - ((dow + 6) % 7));
+  function paintWeek() {
+    $$('.day').forEach(function (b, idx) {
+      var d = new Date(monday); d.setDate(monday.getDate() + idx);
+      var key = iso(d), entry = log[key];
+      b.classList.toggle('is-today', key === today);
+      b.classList.toggle('logged', !!(entry && ((entry.d1 || 0) + (entry.d2 || 0)) > 0));
+    });
+  }
+
+  /* ---- today card ---- */
+  (function () {
+    $('#today-kt').textContent = 'Today · ' + NAMES[dow];
+    var go = $('#today-go');
+    if (!todayKey) {
+      $('#today-h').textContent = 'Rest day';
+      $('#today-p').textContent = 'Sunday is the planned rest day. Recover, eat well, sleep. Day 01 is back tomorrow.';
+      $('#today-gt').textContent = 'Recovery rules'; go.setAttribute('href', '#rules');
+      $('#cta-t').textContent = 'View the program';
+    } else {
+      var n = todayKey === 'd1' ? '01' : '02';
+      $('#today-h').textContent = 'Day ' + n + ' · ' + TITLES[todayKey];
+      $('#today-p').textContent = todayKey === 'd1' ? '+ Swim today. Keep it easy to moderate if lifting fatigue is high.' : 'Push, pull and press. Bench warm-up sets first.';
+      $('#today-gt').textContent = 'Start day ' + n;
+      $('#cta-t').textContent = 'Start day ' + n;
+    }
+  })();
+
+  /* ---- tabs ---- */
+  var tabs = $$('.tab');
+  function select(day, focus) {
+    active = day;
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-day') === day;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      if (on && focus) t.focus();
+    });
+    $$('.panel').forEach(function (p) { p.hidden = p.id !== 'panel-' + day; });
+    $$('#panel-' + day + ' .reveal').forEach(function (el) { el.classList.add('in'); });
+    try { history.replaceState(null, '', day === 'd1' ? '#day-1' : '#day-2'); } catch (e) {}
+    update();
+  }
+  tabs.forEach(function (t, idx) {
+    t.addEventListener('click', function () { select(t.getAttribute('data-day')); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        var n = tabs[(idx + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        select(n.getAttribute('data-day'), true);
+      }
+    });
+  });
+  function scrollToEl(el) { window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset, behavior: smooth }); }
+  function goSession(day) { if (day) select(day); scrollToEl($('.tabbar')); }
+  $$('.day').forEach(function (b) {
+    b.addEventListener('click', function () { var d = b.getAttribute('data-day'); if (d) goSession(d); else scrollToEl($('#rules')); });
+  });
+  ['#cta', '#today-go'].forEach(function (sel) {
+    $(sel).addEventListener('click', function (e) {
+      if ($(sel).getAttribute('href') !== '#session') return;
+      e.preventDefault(); goSession(todayKey || active);
+    });
+  });
+  $('#to-top').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: smooth }); });
+
+  /* ---- sets ---- */
+  function save() {
+    LS.set(SET_KEY, Object.keys(done));
+    var c = { d1: 0, d2: 0 };
+    Object.keys(done).forEach(function (id) { c[id.slice(0, 2)]++; });
+    if (c.d1 + c.d2 > 0) log[today] = c; else delete log[today];
+    var keys = Object.keys(log).sort();
+    while (keys.length > 120) delete log[keys.shift()];
+    LS.set(LOG_KEY, log);
+    paintWeek();
+  }
+  function countDay(day) {
+    var p = $('#panel-' + day);
+    return { n: $$('.set[aria-pressed="true"]', p).length, t: +p.getAttribute('data-total') };
+  }
+  function update() {
+    $$('.ex').forEach(function (ex) {
+      var chips = $$('.set', ex), n = 0;
+      chips.forEach(function (c) { var on = !!done[c.getAttribute('data-id')]; c.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) n++; });
+      ex.classList.toggle('done', n === chips.length);
+    });
+    $$('.group').forEach(function (g) {
+      var n = $$('.set[aria-pressed="true"]', g).length, t = +g.getAttribute('data-sets');
+      $('.g-done', g).textContent = n;
+      g.classList.toggle('complete', n === t);
+    });
+    var a = countDay(active), f = a.t ? a.n / a.t : 0;
+    $('#meter-txt').innerHTML = '<b>' + a.n + '</b> / ' + a.t + ' sets' + (a.n === a.t ? ' · done' : '');
+    $('#meter-fill').style.transform = 'scaleX(' + f + ')';
+    $('#mini-val').style.strokeDashoffset = 100 - f * 100;
+    var rk = todayKey || active, r = countDay(rk), rf = r.t ? r.n / r.t : 0;
+    $('#ring-k').textContent = todayKey ? 'Today · ' + NAMES[dow].slice(0, 3) : 'Sunday · rest';
+    $('#ring-pct').textContent = Math.round(rf * 100) + '%';
+    $('#ring-sets').textContent = r.n + ' / ' + r.t + ' sets';
+    $('#ring-day').textContent = 'Day ' + (rk === 'd1' ? '01' : '02') + (todayKey ? '' : ' preview');
+    $('#ring-val').style.strokeDashoffset = 100 - rf * 100;
+  }
+  document.addEventListener('click', function (e) {
+    var chip = e.target.closest && e.target.closest('.set');
+    if (!chip) return;
+    var id = chip.getAttribute('data-id'), on = !done[id];
+    if (on) done[id] = 1; else delete done[id];
+    save(); update();
+    if (on) {
+      if (navigator.vibrate) { try { navigator.vibrate(16); } catch (err) {} }
+      if (prefs.auto !== false) {
+        var ex = chip.closest('.ex');
+        start(+ex.getAttribute('data-rest') || 90, ex.querySelector('.ex-name').textContent.replace('*', ''));
+      }
+    }
+  });
+  var reset = $('#reset'), armT = 0;
+  reset.addEventListener('click', function () {
+    if (!reset.classList.contains('armed')) {
+      reset.classList.add('armed'); reset.textContent = 'Confirm';
+      clearTimeout(armT); armT = setTimeout(function () { reset.classList.remove('armed'); reset.textContent = 'Reset'; }, 3000);
+      return;
+    }
+    clearTimeout(armT); reset.classList.remove('armed'); reset.textContent = 'Reset';
+    Object.keys(done).forEach(function (id) { if (id.slice(0, 2) === active) delete done[id]; });
+    save(); update();
+  });
+
+  /* ---- rest timer ---- */
+  var dock = $('#dock'), clock = $('#clock'), bar = $('#dock-bar'), lbl = $('#dock-lbl'), auto = $('#auto');
+  var endAt = 0, total = 0, tId = 0, doneT = 0, ac = null, wake = null, baseTitle = document.title;
+  auto.setAttribute('aria-pressed', prefs.auto !== false ? 'true' : 'false');
+  auto.addEventListener('click', function () {
+    prefs.auto = auto.getAttribute('aria-pressed') !== 'true';
+    auto.setAttribute('aria-pressed', prefs.auto ? 'true' : 'false');
+    LS.set(PREF_KEY, prefs);
+  });
+  function fmt(s) { s = Math.max(0, Math.ceil(s)); return pad(Math.floor(s / 60)) + ':' + pad(s % 60); }
+  function audio() {
+    try {
+      if (!ac) { var C = window.AudioContext || window.webkitAudioContext; if (C) ac = new C(); }
+      if (ac && ac.state === 'suspended') ac.resume();
+    } catch (e) {}
+  }
+  function beep() {
+    if (!ac) return;
+    try {
+      var t = ac.currentTime;
+      [0, .3, .6].forEach(function (o, i) {
+        var osc = ac.createOscillator(), g = ac.createGain();
+        osc.type = 'sine'; osc.frequency.value = i === 2 ? 1320 : 880;
+        g.gain.setValueAtTime(.0001, t + o);
+        g.gain.exponentialRampToValueAtTime(.3, t + o + .02);
+        g.gain.exponentialRampToValueAtTime(.0001, t + o + .24);
+        osc.connect(g); g.connect(ac.destination); osc.start(t + o); osc.stop(t + o + .26);
+      });
+    } catch (e) {}
+  }
+  function lock() { try { if ('wakeLock' in navigator && !wake) navigator.wakeLock.request('screen').then(function (w) { wake = w; w.addEventListener('release', function () { wake = null; }); }).catch(function () {}); } catch (e) {} }
+  function unlock() { try { if (wake) wake.release(); } catch (e) {} wake = null; }
+  function start(sec, what) {
+    audio(); clearTimeout(tId); clearTimeout(doneT);
+    total = sec; endAt = Date.now() + sec * 1000;
+    lbl.textContent = what ? 'Rest · ' + what : 'Rest';
+    dock.setAttribute('data-state', 'run');
+    lock(); tick();
+  }
+  function tick() {
+    var left = (endAt - Date.now()) / 1000;
+    if (left <= 0) return finish();
+    clock.textContent = fmt(left);
+    bar.style.transform = 'scaleX(' + Math.min(1, left / total) + ')';
+    document.title = fmt(left) + ' · Rest · HP Gym';
+    tId = setTimeout(tick, 250);
+  }
+  function finish() {
+    clearTimeout(tId);
+    clock.textContent = 'Go'; lbl.textContent = 'Next set'; bar.style.transform = 'scaleX(0)';
+    document.title = baseTitle;
+    dock.setAttribute('data-state', 'done');
+    beep();
+    if (navigator.vibrate) { try { navigator.vibrate([200, 120, 200, 120, 400]); } catch (e) {} }
+    doneT = setTimeout(idle, 4500);
+  }
+  function idle() {
+    clearTimeout(tId); clearTimeout(doneT);
+    dock.setAttribute('data-state', 'idle');
+    clock.textContent = '00:00'; lbl.textContent = 'Rest timer'; bar.style.transform = 'scaleX(0)';
+    document.title = baseTitle; unlock();
+  }
+  $$('.db[data-sec]').forEach(function (b) { b.addEventListener('click', function () { start(+b.getAttribute('data-sec')); }); });
+  $('#plus').addEventListener('click', function () { if (dock.getAttribute('data-state') !== 'run') return; endAt += 15000; total += 15; clearTimeout(tId); tick(); });
+  $('#minus').addEventListener('click', function () { if (dock.getAttribute('data-state') !== 'run') return; endAt -= 15000; clearTimeout(tId); tick(); });
+  $('#stop').addEventListener('click', idle);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && dock.getAttribute('data-state') === 'run') { lock(); clearTimeout(tId); tick(); } });
+
+  /* ---- 8px grid overlay: press g, or open with ?grid ---- */
+  var g8 = $('#g8');
+  function alignGrid() {
+    var w = $('main .wrap'), x = 0;
+    if (w) x = w.getBoundingClientRect().left + parseFloat(getComputedStyle(w).paddingLeft);
+    g8.style.backgroundPosition = x + 'px ' + (-window.pageYOffset) + 'px';
+  }
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'g' || e.key === 'G') && !e.metaKey && !e.ctrlKey && !/input|textarea/i.test(e.target.tagName)) { document.body.classList.toggle('grid8'); alignGrid(); }
+  });
+  if (/[?&]grid\b/.test(location.search)) document.body.classList.add('grid8');
+
+  /* ---- scroll progress + reveal ---- */
+  var prog = $('#progress'), ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      prog.style.transform = 'scaleX(' + (h > 0 ? window.pageYOffset / h : 0) + ')';
+      if (document.body.classList.contains('grid8')) alignGrid();
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px', threshold: .05 });
+    $$('.reveal').forEach(function (el) { io.observe(el); });
+  } else { $$('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+
+  /* ---- init ---- */
+  var h = location.hash;
+  var initial = h === '#day-2' ? 'd2' : h === '#day-1' ? 'd1' : (todayKey || 'd1');
+  paintWeek();
+  select(initial);
+  alignGrid();
+  if (h !== '#day-1' && h !== '#day-2') { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+})();
+</script>
+</body>
+</html>
